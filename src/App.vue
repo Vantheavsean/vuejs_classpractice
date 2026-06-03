@@ -4,7 +4,7 @@ import TheWelcome from './components/TheWelcome.vue'
 </script>
 
 <template>
-  <h1>Hello</h1>
+  <h1>Hello Sis Ling</h1>
   <p>Welcome to your Vue.js app!</p>
 </template>
 
