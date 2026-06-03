@@ -1,11 +1,10 @@
-<script setup>
-import HelloWorld from './components/HelloWorld.vue'
-import TheWelcome from './components/TheWelcome.vue'
-</script>
+<script setup></script>
 
 <template>
-  <h1>Hello Sis Ling</h1>
-  <p>Welcome to your Vue.js app!</p>
+  <!-- <RouterView /> -->
+  <!-- <RouterView></RouterView> -->
+  <router-view />
+  <!-- <router-view></router-view> -->
 </template>
 
-
+<style scoped></style>
